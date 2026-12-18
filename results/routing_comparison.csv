@@ -1,0 +1,3 @@
+Plan,Truck km,Trips,Routes
+Nearest neighbour,1266.0,6,Farm 02 > Farm 06 | Farm 01 > Farm 05 > Farm 14 | Farm 13 > Farm 11 > Farm 09 | Farm 10 > Farm 08 | Farm 07 > Farm 04 > Farm 03 | Farm 12
+MIP CVRP (HiGHS),1021.3,6,Farm 01 | Farm 06 > Farm 02 | Farm 08 > Farm 04 > Farm 07 | Farm 10 > Farm 14 > Farm 05 | Farm 12 > Farm 03 | Farm 13 > Farm 11 > Farm 09

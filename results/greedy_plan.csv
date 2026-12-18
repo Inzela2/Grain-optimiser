@@ -1,0 +1,29 @@
+site,port,grade,tonnes
+Coonamble,Newcastle,barley,200.0
+Coonamble,Newcastle,wheat,8600.0
+Dubbo,Newcastle,barley,2000.0
+Dubbo,Newcastle,wheat,11700.0
+Echuca,Geelong,barley,6400.0
+Echuca,Geelong,wheat,5200.0
+Forbes,Port Kembla,barley,4800.0
+Forbes,Port Kembla,wheat,9000.0
+Gunnedah,Newcastle,barley,4000.0
+Gunnedah,Newcastle,wheat,16000.0
+Horsham,Geelong,barley,2000.0
+Horsham,Geelong,wheat,11400.0
+Horsham,Portland,barley,5100.0
+Junee,Port Kembla,barley,10200.0
+Junee,Port Kembla,wheat,5300.0
+Narrabri,Newcastle,barley,4100.0
+Narrabri,Newcastle,wheat,17100.0
+Ouyen,Portland,barley,8300.0
+Ouyen,Portland,wheat,8300.0
+Parkes,Newcastle,wheat,1300.0
+Parkes,Port Kembla,barley,2800.0
+Parkes,Port Kembla,wheat,15600.0
+Swan Hill,Geelong,barley,8700.0
+Swan Hill,Geelong,wheat,8600.0
+Temora,Geelong,barley,2700.0
+Temora,Port Kembla,wheat,2300.0
+Temora,Portland,barley,5800.0
+West Wyalong,Portland,barley,2100.0

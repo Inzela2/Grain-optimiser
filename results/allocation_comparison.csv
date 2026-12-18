@@ -1,0 +1,3 @@
+Plan,Total cost ($),Cost per tonne ($),Truck trips,Truck km,Lanes used
+Greedy rule of thumb,12868337,67.87,4744,3959212,17
+MIP (HiGHS),12287594,64.81,4740,3772998,15

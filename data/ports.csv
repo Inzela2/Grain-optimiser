@@ -1,0 +1,5 @@
+port,lat,lon,capacity,min_load
+Newcastle,-32.92,151.78,65000,35000
+Port Kembla,-34.47,150.9,50000,30000
+Geelong,-38.15,144.36,45000,25000
+Portland,-38.34,141.6,35000,20000
